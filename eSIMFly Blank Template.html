@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>eSIMFly — Blank Template</title>
+<link rel="stylesheet" href="styles/deck.css" />
+<style>
+  /* per-slide helpers used inline below */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+  .col { display: flex; flex-direction: column; }
+</style>
+</head>
+<body>
+
+<template id="__bundler_thumbnail" data-bg-color="#2563EB">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#2563EB"/>
+    <g transform="translate(470 250)" fill="#ffffff">
+      <rect x="0" y="150" width="60" height="110" rx="30"/>
+      <rect x="100" y="90" width="60" height="170" rx="30"/>
+      <rect x="200" y="20" width="60" height="240" rx="30"/>
+      <path d="M-10 290C40 330 220 330 270 290" stroke="#ffffff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    </g>
+  </svg>
+</template>
+
+<deck-stage width="1920" height="1080">
+
+  <!-- ============================================================
+       01 · COVER  (dark)
+       ============================================================ -->
+  <section class="slide dark" data-label="Cover">
+    <!-- big decorative bars, top-right -->
+    <div class="bars-deco" style="top:-40px; right:120px; opacity:.16; transform:rotate(0);">
+      <i style="height:240px"></i><i style="height:360px"></i><i style="height:520px"></i><i style="height:680px"></i>
+    </div>
+
+    <div class="pad col" style="flex:1; justify-content:center; gap:0; padding:92px 140px;">
+      <div class="logo-row anim" style="margin-bottom:44px;">
+        <!-- white wordmark lockup -->
+        <svg class="logo-svg" viewBox="0 0 290 80" xmlns="http://www.w3.org/2000/svg" aria-label="eSIMFly">
+          <defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93C5FD"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs>
+          <g transform="translate(0 8) scale(2)"><rect x="4" y="13" width="6" height="11" rx="3" fill="url(#cg)"/><rect x="13" y="8" width="6" height="16" rx="3" fill="url(#cg)"/><rect x="22" y="3" width="6" height="21" rx="3" fill="url(#cg)"/><path d="M3 27.5C7 30.5 25 30.5 29 27.5" stroke="url(#cg)" stroke-width="2.4" stroke-linecap="round" fill="none"/></g>
+          <text x="80" y="54" font-family="Inter, sans-serif" font-size="46" letter-spacing="-1"><tspan font-weight="700" fill="#fff">eSIM</tspan><tspan font-weight="400" fill="#cfe0ff">Fly</tspan></text>
+        </svg>
+      </div>
+
+      <div class="kicker on-dark anim anim-2" style="margin-bottom:28px;">Section overline · Date</div>
+      <h1 class="display anim anim-2" style="max-width:1280px;">Your headline goes<br><span class="grad-text" style="background:var(--grad-bars);-webkit-background-clip:text;background-clip:text;color:transparent;">here on two lines.</span></h1>
+      <p class="lead anim anim-3" style="max-width:980px; margin-top:36px;">A one- to two-sentence subhead that frames what this presentation is about and why it matters to the audience.</p>
+
+      <div class="anim anim-4" style="display:flex; gap:18px; margin-top:44px;">
+        <span class="pill ghost-dark">Key point one</span>
+        <span class="pill ghost-dark">Key point two</span>
+        <span class="pill ghost-dark">Key point three</span>
+      </div>
+    </div>
+
+    <div class="foot on-dark">
+      <span class="dotmark">Confidential · For discussion</span>
+      <span>esimfly.app</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       02 · AGENDA  (light)
+       ============================================================ -->
+  <section class="slide" data-label="Agenda">
+    <div class="pad col" style="flex:1;">
+      <div class="kicker anim">Section overline</div>
+      <h2 class="h1 anim anim-2" style="margin:32px 0 80px;">Agenda</h2>
+
+      <div class="grid-2" style="row-gap:8px; column-gap:120px; max-width:1500px;">
+        <div class="agenda-item anim anim-2">
+          <span class="num">01</span>
+          <div>
+            <div class="h4">Topic one</div>
+            <div class="small" style="margin-top:8px;">One-line description of this topic</div>
+          </div>
+        </div>
+        <div class="agenda-item anim anim-3">
+          <span class="num">02</span>
+          <div>
+            <div class="h4">Topic two</div>
+            <div class="small" style="margin-top:8px;">One-line description of this topic</div>
+          </div>
+        </div>
+        <div class="agenda-item anim anim-3">
+          <span class="num">03</span>
+          <div>
+            <div class="h4">Topic three</div>
+            <div class="small" style="margin-top:8px;">One-line description of this topic</div>
+          </div>
+        </div>
+        <div class="agenda-item anim anim-4">
+          <span class="num">04</span>
+          <div>
+            <div class="h4">Topic four</div>
+            <div class="small" style="margin-top:8px;">One-line description of this topic</div>
+          </div>
+        </div>
+        <div class="agenda-item anim anim-4">
+          <span class="num">05</span>
+          <div>
+            <div class="h4">Topic five</div>
+            <div class="small" style="margin-top:8px;">One-line description of this topic</div>
+          </div>
+        </div>
+        <div class="agenda-item anim anim-5">
+          <span class="num">06</span>
+          <div>
+            <div class="h4">Topic six</div>
+            <div class="small" style="margin-top:8px;">One-line description of this topic</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span class="dotmark"><svg class="logo-svg sm" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93C5FD"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs><rect x="4" y="13" width="6" height="11" rx="3" fill="url(#m2)"/><rect x="13" y="8" width="6" height="16" rx="3" fill="url(#m2)"/><rect x="22" y="3" width="6" height="21" rx="3" fill="url(#m2)"/><path d="M3 27.5C7 30.5 25 30.5 29 27.5" stroke="url(#m2)" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>eSIMFly</span>
+      <span class="pageno">02 / 12</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       03 · SECTION DIVIDER  (dark) — reusable template
+       ============================================================ -->
+  <section class="slide dark" data-label="Section">
+    <div class="bars-deco" style="bottom:0; right:160px; opacity:.5; gap:30px;">
+      <i style="height:160px"></i><i style="height:260px"></i><i style="height:400px"></i><i style="height:560px"></i>
+    </div>
+    <div class="pad col" style="flex:1; justify-content:center;">
+      <div class="giant-num anim">01</div>
+      <div class="kicker on-dark anim anim-2" style="margin:28px 0 24px;">Section</div>
+      <h2 class="h1 anim anim-2" style="max-width:1200px;">Section title</h2>
+      <p class="lead anim anim-3" style="max-width:900px; margin-top:36px;">A short framing sentence that introduces this section of the deck.</p>
+    </div>
+    <div class="foot on-dark">
+      <span class="dotmark">eSIMFly</span>
+      <span class="pageno">03 / 12</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       04 · BIG STATEMENT  (light)
+       ============================================================ -->
+  <section class="slide" data-label="Statement">
+    <div class="pad col" style="flex:1; justify-content:center;">
+      <div class="kicker anim">Section overline</div>
+      <h2 class="h1 anim anim-2" style="max-width:1500px; margin-top:40px;">A bold statement with a <span class="grad-text">key number</span> that anchors the single point you want to land.</h2>
+      <div class="grid-3 anim anim-3" style="margin-top:96px; max-width:1500px;">
+        <div>
+          <div class="h2 grad-text">00%</div>
+          <div class="body" style="margin-top:14px;">Supporting detail that explains this figure in one short sentence.</div>
+        </div>
+        <div>
+          <div class="h2 grad-text">00x</div>
+          <div class="body" style="margin-top:14px;">Supporting detail that explains this figure in one short sentence.</div>
+        </div>
+        <div>
+          <div class="h2 grad-text">0,000</div>
+          <div class="body" style="margin-top:14px;">Supporting detail that explains this figure in one short sentence.</div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span class="dotmark">eSIMFly</span>
+      <span class="pageno">04 / 12</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       05 · METRICS HIGHLIGHT  (light) — stat cards
+       ============================================================ -->
+  <section class="slide" data-label="Metrics">
+    <div class="pad col" style="flex:1;">
+      <div class="kicker anim">Section overline</div>
+      <h2 class="h1 anim anim-2" style="margin:32px 0 72px;">Section headline</h2>
+
+      <div class="grid-4" style="flex:1; align-content:start;">
+        <div class="card anim anim-2 col" style="padding:48px 44px; justify-content:space-between; min-height:300px;">
+          <div class="eyebrow">Metric label</div>
+          <div><div class="display" style="font-size:92px;">0,000</div></div>
+          <div style="display:flex; align-items:center; gap:10px;"><span class="pill" style="font-size:20px; padding:8px 16px; background:#DCFCE7; color:#15803d;">▲ 0%</span><span class="small">vs last period</span></div>
+        </div>
+        <div class="card anim anim-3 col" style="padding:48px 44px; justify-content:space-between; min-height:300px;">
+          <div class="eyebrow">Metric label</div>
+          <div><div class="display" style="font-size:92px;">0,000</div></div>
+          <div style="display:flex; align-items:center; gap:10px;"><span class="pill" style="font-size:20px; padding:8px 16px; background:#DCFCE7; color:#15803d;">▲ 0%</span><span class="small">vs last period</span></div>
+        </div>
+        <div class="card anim anim-4 col" style="padding:48px 44px; justify-content:space-between; min-height:300px;">
+          <div class="eyebrow">Metric label</div>
+          <div><div class="display" style="font-size:92px;">0.0<span style="font-size:46px; font-weight:700; color:var(--ink-3);"> TB</span></div></div>
+          <div style="display:flex; align-items:center; gap:10px;"><span class="pill" style="font-size:20px; padding:8px 16px; background:#DCFCE7; color:#15803d;">▲ 0%</span><span class="small">vs last period</span></div>
+        </div>
+        <div class="card anim anim-5 col" style="padding:48px 44px; justify-content:space-between; min-height:300px; border-color:var(--cobalt); box-shadow:0 0 0 4px rgba(37,99,235,.12), var(--shadow-pop);">
+          <div class="eyebrow" style="color:var(--cobalt);">Metric label</div>
+          <div><div class="display grad-text" style="font-size:92px;">$0.0k</div></div>
+          <div style="display:flex; align-items:center; gap:10px;"><span class="pill" style="font-size:20px; padding:8px 16px; background:#DCFCE7; color:#15803d;">▲ 0%</span><span class="small">vs last period</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span class="dotmark">eSIMFly</span>
+      <span class="pageno">05 / 12</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       06 · TWO-COLUMN · How it works  (light)
+       ============================================================ -->
+  <section class="slide" data-label="How it works">
+    <div class="pad" style="flex:1; display:grid; grid-template-columns:1.15fr .85fr; gap:120px; align-items:center;">
+      <div class="col">
+        <div class="kicker anim">Section overline</div>
+        <h2 class="h1 anim anim-2" style="margin:32px 0 64px;">Section headline</h2>
+
+        <div class="col" style="gap:48px;">
+          <div class="step anim anim-2" style="display:flex; gap:32px;">
+            <span class="num" style="font-size:36px;">01</span>
+            <div>
+              <div class="h3">Step one</div>
+              <div class="body" style="margin-top:10px; max-width:620px;">A short description of this step in one or two lines.</div>
+            </div>
+          </div>
+          <div class="step anim anim-3" style="display:flex; gap:32px;">
+            <span class="num" style="font-size:36px;">02</span>
+            <div>
+              <div class="h3">Step two</div>
+              <div class="body" style="margin-top:10px; max-width:620px;">A short description of this step in one or two lines.</div>
+            </div>
+          </div>
+          <div class="step anim anim-4" style="display:flex; gap:32px;">
+            <span class="num" style="font-size:36px;">03</span>
+            <div>
+              <div class="h3">Step three</div>
+              <div class="body" style="margin-top:10px; max-width:620px;">A short description of this step in one or two lines.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- phone mock -->
+      <div class="anim anim-3" style="justify-self:center;">
+        <div style="width:420px; height:840px; border-radius:64px; background:#0F2040; padding:16px; box-shadow:var(--shadow-pop);">
+          <div style="width:100%; height:100%; border-radius:50px; background:var(--grad-dark); overflow:hidden; position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:34px;">
+            <div style="position:absolute; top:22px; left:50%; transform:translateX(-50%); width:130px; height:32px; background:#000; border-radius:20px;"></div>
+            <div class="bars-deco" style="position:static;">
+              <i style="height:60px; width:36px;"></i><i style="height:96px; width:36px;"></i><i style="height:140px; width:36px;"></i>
+            </div>
+            <div style="color:#fff; font-size:30px; font-weight:700;">Label · Value</div>
+            <div style="color:#9fc0ff; font-size:22px; margin-top:-22px;">Status text</div>
+            <div style="background:#fff; border-radius:18px; padding:18px;">
+              <div style="width:150px; height:150px; border-radius:10px; background:
+                conic-gradient(#0F2040 0 25%, #fff 0 50%, #0F2040 0 75%, #fff 0) 0/40px 40px;"></div>
+            </div>
+            <div style="color:rgba(255,255,255,.6); font-size:19px;">Caption text</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span class="dotmark">eSIMFly</span>
+      <span class="pageno">06 / 12</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       07 · FEATURE GRID  (light)
+       ============================================================ -->
+  <section class="slide" data-label="Features">
+    <div class="pad col" style="flex:1;">
+      <div class="kicker anim">Section overline</div>
+      <h2 class="h1 anim anim-2" style="margin:32px 0 72px;">Section headline</h2>
+
+      <div class="grid-3" style="row-gap:48px; column-gap:48px; flex:1; align-content:start;">
+        <div class="feature anim anim-2">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5L19.5 10H13z"/></svg></div>
+          <div class="h3" style="margin-top:24px;">Feature one</div>
+          <div class="body" style="margin-top:12px;">A one-line description of this feature.</div>
+        </div>
+        <div class="feature anim anim-2">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 2.5 15 0 18M12 3c-2.5 2.5-2.5 15 0 18"/></svg></div>
+          <div class="h3" style="margin-top:24px;">Feature two</div>
+          <div class="body" style="margin-top:12px;">A one-line description of this feature.</div>
+        </div>
+        <div class="feature anim anim-3">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round"><path d="M4 20v-3M10 20v-7M16 20v-11M22 20V5"/></svg></div>
+          <div class="h3" style="margin-top:24px;">Feature three</div>
+          <div class="body" style="margin-top:12px;">A one-line description of this feature.</div>
+        </div>
+        <div class="feature anim anim-3">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11A8 8 0 0 0 6.3 6.3L3 9.5M3 9.5V4M3 9.5h5.5"/><path d="M4 13a8 8 0 0 0 13.7 4.7L21 14.5M21 14.5V20M21 14.5h-5.5"/></svg></div>
+          <div class="h3" style="margin-top:24px;">Feature four</div>
+          <div class="body" style="margin-top:12px;">A one-line description of this feature.</div>
+        </div>
+        <div class="feature anim anim-4">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg></div>
+          <div class="h3" style="margin-top:24px;">Feature five</div>
+          <div class="body" style="margin-top:12px;">A one-line description of this feature.</div>
+        </div>
+        <div class="feature anim anim-4">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg></div>
+          <div class="h3" style="margin-top:24px;">Feature six</div>
+          <div class="body" style="margin-top:12px;">A one-line description of this feature.</div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span class="dotmark">eSIMFly</span>
+      <span class="pageno">07 / 12</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       08 · PRICING / COMPARISON TABLE  (light)
+       ============================================================ -->
+  <section class="slide" data-label="Pricing">
+    <div class="pad col" style="flex:1;">
+      <div class="kicker anim">Section overline</div>
+      <h2 class="h1 anim anim-2" style="margin:32px 0 64px;">Section headline</h2>
+
+      <div class="grid-4 anim anim-2" style="gap:28px;">
+        <div class="card col" style="padding:44px 36px; gap:0;">
+          <div class="eyebrow">Tier one</div>
+          <div class="h2" style="margin:18px 0 4px;">$00</div>
+          <div class="small">Data · Duration</div>
+          <div style="height:1px; background:var(--line); margin:28px 0;"></div>
+          <ul class="plan-list"><li>Feature line</li><li>Feature line</li><li>Feature line</li></ul>
+        </div>
+        <div class="card col" style="padding:44px 36px; gap:0; position:relative; border:2px solid var(--cobalt); box-shadow:0 0 0 4px rgba(37,99,235,.1), var(--shadow-pop);">
+          <span class="tag" style="position:absolute; top:-16px; left:36px;">Badge</span>
+          <div class="eyebrow" style="color:var(--cobalt);">Tier two</div>
+          <div class="h2 grad-text" style="margin:18px 0 4px;">$00</div>
+          <div class="small">Data · Duration</div>
+          <div style="height:1px; background:var(--line); margin:28px 0;"></div>
+          <ul class="plan-list"><li>Feature line</li><li>Feature line</li><li>Feature line</li><li>Feature line</li></ul>
+        </div>
+        <div class="card col" style="padding:44px 36px; gap:0;">
+          <div class="eyebrow">Tier three</div>
+          <div class="h2" style="margin:18px 0 4px;">$00</div>
+          <div class="small">Data · Duration</div>
+          <div style="height:1px; background:var(--line); margin:28px 0;"></div>
+          <ul class="plan-list"><li>Feature line</li><li>Feature line</li><li>Feature line</li></ul>
+        </div>
+        <div class="card col" style="padding:44px 36px; gap:0;">
+          <div class="eyebrow">Tier four</div>
+          <div class="h2" style="margin:18px 0 4px;">$00</div>
+          <div class="small">Data · Duration</div>
+          <div style="height:1px; background:var(--line); margin:28px 0;"></div>
+          <ul class="plan-list"><li>Feature line</li><li>Feature line</li><li>Feature line</li></ul>
+        </div>
+      </div>
+      <p class="small anim anim-4" style="margin-top:40px;">An optional footnote line for caveats, disclaimers, or supporting detail.</p>
+    </div>
+    <div class="foot">
+      <span class="dotmark">eSIMFly</span>
+      <span class="pageno">08 / 12</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       09 · TRACTION BAR CHART  (light)
+       ============================================================ -->
+  <section class="slide" data-label="Traction">
+    <div class="pad" style="flex:1; display:grid; grid-template-columns:.8fr 1.2fr; gap:120px; align-items:center;">
+      <div class="col">
+        <div class="kicker anim">Section overline</div>
+        <h2 class="h1 anim anim-2" style="margin:32px 0 40px;">Section headline with a key result</h2>
+        <p class="body anim anim-2" style="max-width:560px;">A short paragraph giving context for the chart: what drove the trend and why it matters.</p>
+        <div class="anim anim-3" style="display:flex; gap:56px; margin-top:56px;">
+          <div><div class="h2 grad-text">00%</div><div class="small" style="margin-top:6px;">Stat label</div></div>
+          <div><div class="h2 grad-text">0.0★</div><div class="small" style="margin-top:6px;">Stat label</div></div>
+        </div>
+      </div>
+
+      <!-- CSS bar chart -->
+      <div class="anim anim-3 col" style="height:660px;">
+        <div class="small" style="margin-bottom:22px; align-self:flex-start;">Chart label</div>
+        <div style="flex:1; display:flex; align-items:flex-end; gap:30px; border-bottom:2px solid var(--line); margin-bottom:48px;">
+          <div class="chart-bar" style="--h:14%;"><span class="cap">Q1·25</span></div>
+          <div class="chart-bar" style="--h:22%;"><span class="cap">Q2</span></div>
+          <div class="chart-bar" style="--h:30%;"><span class="cap">Q3</span></div>
+          <div class="chart-bar" style="--h:41%;"><span class="cap">Q4</span></div>
+          <div class="chart-bar" style="--h:55%;"><span class="cap">Q1·26</span></div>
+          <div class="chart-bar" style="--h:72%;"><span class="cap">Q2</span></div>
+          <div class="chart-bar" style="--h:100%;" data-top><span class="val">0,000</span><span class="cap">Q3</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span class="dotmark">eSIMFly</span>
+      <span class="pageno">09 / 12</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       10 · ROADMAP / TIMELINE  (light)
+       ============================================================ -->
+  <section class="slide" data-label="Roadmap">
+    <div class="pad col" style="flex:1;">
+      <div class="kicker anim">Section overline</div>
+      <h2 class="h1 anim anim-2" style="margin:32px 0 96px;">Section headline</h2>
+
+      <div style="position:relative; flex:1;">
+        <div style="position:absolute; top:36px; left:0; right:0; height:3px; background:var(--line);"></div>
+        <div class="grid-4" style="gap:0; position:relative;">
+          <div class="road anim anim-2">
+            <div class="dot"></div>
+            <div class="eyebrow" style="color:var(--cobalt);">Phase · Status</div>
+            <div class="h3" style="margin:16px 0 12px;">Milestone one</div>
+            <div class="body">A one-line description of this milestone.</div>
+          </div>
+          <div class="road anim anim-3">
+            <div class="dot"></div>
+            <div class="eyebrow">Phase</div>
+            <div class="h3" style="margin:16px 0 12px;">Milestone two</div>
+            <div class="body">A one-line description of this milestone.</div>
+          </div>
+          <div class="road anim anim-4">
+            <div class="dot"></div>
+            <div class="eyebrow">Phase</div>
+            <div class="h3" style="margin:16px 0 12px;">Milestone three</div>
+            <div class="body">A one-line description of this milestone.</div>
+          </div>
+          <div class="road anim anim-5">
+            <div class="dot"></div>
+            <div class="eyebrow">Phase</div>
+            <div class="h3" style="margin:16px 0 12px;">Milestone four</div>
+            <div class="body">A one-line description of this milestone.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span class="dotmark">eSIMFly</span>
+      <span class="pageno">10 / 12</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       11 · TEAM  (light)
+       ============================================================ -->
+  <section class="slide" data-label="Team">
+    <div class="pad col" style="flex:1;">
+      <div class="kicker anim">Section overline</div>
+      <h2 class="h1 anim anim-2" style="margin:32px 0 72px;">Section headline</h2>
+
+      <div class="grid-4" style="gap:48px;">
+        <div class="member anim anim-2">
+          <div class="avatar"></div>
+          <div class="h3" style="margin-top:24px;">Full Name</div>
+          <div class="eyebrow" style="color:var(--cobalt); margin-top:8px;">Role / title</div>
+          <div class="body" style="margin-top:14px;">A one-line bio for this person.</div>
+        </div>
+        <div class="member anim anim-3">
+          <div class="avatar"></div>
+          <div class="h3" style="margin-top:24px;">Full Name</div>
+          <div class="eyebrow" style="color:var(--cobalt); margin-top:8px;">Role / title</div>
+          <div class="body" style="margin-top:14px;">A one-line bio for this person.</div>
+        </div>
+        <div class="member anim anim-4">
+          <div class="avatar"></div>
+          <div class="h3" style="margin-top:24px;">Full Name</div>
+          <div class="eyebrow" style="color:var(--cobalt); margin-top:8px;">Role / title</div>
+          <div class="body" style="margin-top:14px;">A one-line bio for this person.</div>
+        </div>
+        <div class="member anim anim-5">
+          <div class="avatar"></div>
+          <div class="h3" style="margin-top:24px;">Full Name</div>
+          <div class="eyebrow" style="color:var(--cobalt); margin-top:8px;">Role / title</div>
+          <div class="body" style="margin-top:14px;">A one-line bio for this person.</div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span class="dotmark">eSIMFly</span>
+      <span class="pageno">11 / 12</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       12 · CLOSING / CONTACT  (dark)
+       ============================================================ -->
+  <section class="slide dark" data-label="Closing">
+    <div class="bars-deco" style="bottom:-30px; left:120px; opacity:.16;">
+      <i style="height:280px"></i><i style="height:420px"></i><i style="height:600px"></i>
+    </div>
+    <div class="pad col" style="flex:1; justify-content:center;">
+      <div class="kicker on-dark anim">Section overline</div>
+      <h2 class="display anim anim-2" style="font-size:104px; margin-top:36px; max-width:1300px;">Closing headline<br>goes here.</h2>
+      <p class="lead anim anim-3" style="max-width:880px; margin-top:44px;">A final call-to-action sentence inviting the audience to take the next step.</p>
+
+      <div class="anim anim-4" style="display:flex; gap:60px; margin-top:80px; align-items:center;">
+        <div><div class="eyebrow" style="color:rgba(255,255,255,.5);">Email</div><div class="h4" style="margin-top:8px;">email@company.com</div></div>
+        <div style="width:1px; height:60px; background:rgba(255,255,255,.18);"></div>
+        <div><div class="eyebrow" style="color:rgba(255,255,255,.5);">Web</div><div class="h4" style="margin-top:8px;">esimfly.app</div></div>
+        <div style="width:1px; height:60px; background:rgba(255,255,255,.18);"></div>
+        <div><div class="eyebrow" style="color:rgba(255,255,255,.5);">Business</div><div class="h4" style="margin-top:8px;">company.com/page</div></div>
+      </div>
+    </div>
+
+    <div class="foot on-dark">
+      <span class="dotmark">
+        <svg class="logo-svg sm" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93C5FD"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><rect x="4" y="13" width="6" height="11" rx="3" fill="url(#m3)"/><rect x="13" y="8" width="6" height="16" rx="3" fill="url(#m3)"/><rect x="22" y="3" width="6" height="21" rx="3" fill="url(#m3)"/><path d="M3 27.5C7 30.5 25 30.5 29 27.5" stroke="url(#m3)" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+        eSIMFly
+      </span>
+      <span class="pageno">12 / 12</span>
+    </div>
+  </section>
+
+</deck-stage>
+
+<!-- slide-specific component styles -->
+<style>
+  .agenda-item { display:flex; gap:32px; align-items:flex-start; padding:30px 0; border-top:1px solid var(--line); }
+  .agenda-item .num { padding-top:4px; }
+
+  .feature .ic {
+    width:84px; height:84px; border-radius:20px; display:flex; align-items:center; justify-content:center;
+    background:var(--ice); box-shadow:inset 0 0 0 1px var(--mist);
+  }
+  .feature .ic svg { width:40px; height:40px; display:block; }
+
+  .plan-list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:16px; }
+  .plan-list li { position:relative; padding-left:36px; font-size:23px; color:var(--ink-2); line-height:1.4; }
+  .plan-list li::before {
+    content:""; position:absolute; left:0; top:9px; width:20px; height:11px;
+    border-left:3px solid var(--cobalt); border-bottom:3px solid var(--cobalt);
+    transform:rotate(-45deg);
+  }
+
+  .chart-bar { flex:1; height:var(--h); border-radius:18px 18px 0 0; background:linear-gradient(180deg, #BFDBFE, #DBEAFE); position:relative; }
+  .chart-bar[data-top] { background:var(--grad-bars); box-shadow:var(--shadow-cta); }
+  .chart-bar .cap { position:absolute; bottom:-44px; left:0; right:0; text-align:center; font-size:20px; color:var(--ink-3); font-weight:600; }
+  .chart-bar .val { position:absolute; top:-52px; left:0; right:0; text-align:center; font-size:28px; font-weight:800; color:var(--cobalt); }
+
+  .road { padding-right:48px; }
+  .road .dot { width:22px; height:22px; border-radius:50%; background:var(--line-2); margin-bottom:48px; }
+  .road:first-child .dot { background:var(--cobalt); box-shadow:0 0 0 6px rgba(37,99,235,.18); }
+
+  .member .avatar {
+    width:100%; aspect-ratio:1/1; border-radius:24px;
+    background:
+      radial-gradient(120% 120% at 50% 25%, #DBEAFE 0%, #93C5FD 55%, #3B82F6 100%);
+    box-shadow:inset 0 0 0 1px rgba(37,99,235,.18);
+  }
+</style>
+
+<script src="deck-stage.js"></script>
+</body>
+</html>

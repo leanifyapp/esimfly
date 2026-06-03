@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>eSIMFly — Email Signature</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{--bg:#F8FAFC;--surface:#fff;--border:#E2E8F0;--text:#0F172A;--text2:#475569;--text3:#94A3B8;--accent:#2563EB}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);padding:40px 20px;display:flex;justify-content:center}
+  .wrap{width:100%;max-width:760px}
+  h1{font-size:26px;font-weight:600;letter-spacing:-.5px;margin:0 0 4px}
+  .sub{color:var(--text2);font-size:15px;line-height:1.6;margin:0 0 26px}
+  .panel{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px 24px;margin-bottom:20px;box-shadow:0 1px 2px rgba(15,23,42,.04),0 6px 20px rgba(15,23,42,.05)}
+  .panel h2{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--text3);margin:0 0 14px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  label{display:block;font-size:12px;font-weight:500;color:var(--text2);margin-bottom:5px}
+  input{width:100%;border:1px solid var(--border);border-radius:9px;padding:9px 11px;font-size:14px;font-family:inherit;color:var(--text)}
+  input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(37,99,235,.18)}
+  .seg{display:inline-flex;background:#F1F5F9;border-radius:9px;padding:3px;gap:2px}
+  .seg button{border:none;background:none;padding:7px 14px;border-radius:7px;font-size:13px;font-weight:500;color:var(--text2);cursor:pointer}
+  .seg button.on{background:#fff;color:var(--text);box-shadow:0 1px 2px rgba(15,23,42,.1)}
+  .previewbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+  .copybtn{display:inline-flex;align-items:center;gap:7px;background:linear-gradient(135deg,#3B82F6,#2563EB);color:#fff;border:none;border-radius:9px;padding:10px 16px;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 4px 12px rgba(37,99,235,.25)}
+  .copybtn:active{transform:translateY(1px)}
+  .stage{background:#fff;border:1px dashed var(--border);border-radius:12px;padding:26px}
+  .note{font-size:12.5px;color:var(--text3);line-height:1.6;margin-top:12px}
+  .note code{background:#F1F5F9;padding:1px 6px;border-radius:5px;font-size:11.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Email signature</h1>
+  <p class="sub">One neutral signature that works for consumer &amp; business mail. Edit the fields, pick a theme, then <b>Copy</b> and paste into Gmail, Outlook or Apple Mail.</p>
+
+  <div class="panel">
+    <h2>Your details</h2>
+    <div class="grid">
+      <div><label>Full name</label><input id="f-name" value="Aria Nakamura" /></div>
+      <div><label>Title</label><input id="f-title" value="Partnerships Lead" /></div>
+      <div><label>Phone</label><input id="f-phone" value="+65 8123 4567" /></div>
+      <div><label>Email</label><input id="f-email" value="aria@esimfly.net" /></div>
+      <div><label>Website</label><input id="f-web" value="esimfly.net" /></div>
+      <div><label>Theme</label>
+        <div class="seg" id="seg">
+          <button data-t="light" class="on">Light</button>
+          <button data-t="dark">Dark</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="previewbar">
+      <h2 style="margin:0">Preview</h2>
+      <button class="copybtn" id="copy">Copy signature</button>
+    </div>
+    <div class="stage" id="stage"></div>
+    <p class="note">Logo uses <code>assets/logo-primary.png</code>. For production, host that PNG and replace the image <code>src</code> with its public URL — most mail clients won't display local or embedded images. Fonts fall back to Arial/Helvetica (email-safe).</p>
+  </div>
+</div>
+
+<script>
+  var el = function(id){return document.getElementById(id);};
+  var theme = "light";
+  function v(id){return el(id).value;}
+  function esc(s){return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+  function sig(){
+    var dark = theme === "dark";
+    var ink   = dark ? "#E8EEF8" : "#0F172A";
+    var muted = dark ? "#9FB2D0" : "#475569";
+    var rule  = dark ? "#233a63" : "#E2E8F0";
+    var accent= dark ? "#60A5FA" : "#2563EB";
+    var bg    = dark ? "#0B1B36" : "#FFFFFF";
+    var logo  = dark ? "assets/logo-white.png" : "assets/logo-primary.png";
+    var phone = esc(v("f-phone")), email = esc(v("f-email")), web = esc(v("f-web"));
+    return ''
++'<table cellpadding="0" cellspacing="0" border="0" style="background:'+bg+';border-collapse:collapse;font-family:Helvetica,Arial,sans-serif">'
++'<tr><td style="padding:4px 20px 4px 4px;vertical-align:middle;border-right:2px solid '+accent+'">'
++'<img src="assets/logo-mark-128.png" width="52" height="52" alt="eSIMFly" style="display:block" />'
++'</td><td style="padding:2px 0 2px 20px;vertical-align:middle">'
++'<div style="font-size:16px;font-weight:bold;color:'+ink+';line-height:1.2">'+esc(v("f-name"))+'</div>'
++'<div style="font-size:13px;color:'+muted+';padding-top:2px">'+esc(v("f-title"))+' · <span style="color:'+accent+'">eSIMFly</span></div>'
++'<div style="font-size:12px;color:'+muted+';padding-top:9px;line-height:1.7">'
++'<a href="tel:'+phone.replace(/\s/g,'')+'" style="color:'+muted+';text-decoration:none">'+phone+'</a>'
++' &nbsp;·&nbsp; <a href="mailto:'+email+'" style="color:'+accent+';text-decoration:none">'+email+'</a>'
++' &nbsp;·&nbsp; <a href="https://'+web+'" style="color:'+accent+';text-decoration:none">'+web+'</a>'
++'</div>'
++'<div style="padding-top:10px">'
++'<span style="font-size:11px;font-weight:bold;color:'+accent+';background:'+(dark?'#13294d':'#EFF6FF')+';padding:4px 9px;border-radius:5px">★ 4.8 · 200+ countries · Instant eSIM</span>'
++'</div>'
++'</td></tr></table>';
+  }
+
+  function render(){ el("stage").innerHTML = sig(); }
+  ["f-name","f-title","f-phone","f-email","f-web"].forEach(function(id){ el(id).addEventListener("input", render); });
+  document.querySelectorAll("#seg button").forEach(function(b){
+    b.addEventListener("click", function(){
+      document.querySelectorAll("#seg button").forEach(function(x){x.classList.remove("on");});
+      b.classList.add("on"); theme = b.dataset.t;
+      el("stage").style.background = theme === "dark" ? "#0B1B36" : "#fff";
+      render();
+    });
+  });
+
+  el("copy").addEventListener("click", async function(){
+    var html = sig();
+    try{
+      await navigator.clipboard.write([new ClipboardItem({"text/html": new Blob([html],{type:"text/html"}), "text/plain": new Blob([el("stage").innerText],{type:"text/plain"})})]);
+      el("copy").textContent = "Copied ✓";
+    }catch(e){
+      var r = document.createRange(); r.selectNode(el("stage"));
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      document.execCommand("copy"); s.removeAllRanges();
+      el("copy").textContent = "Copied ✓";
+    }
+    setTimeout(function(){ el("copy").textContent = "Copy signature"; }, 1800);
+  });
+
+  render();
+</script>
+</body>
+</html>

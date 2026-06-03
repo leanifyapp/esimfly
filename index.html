@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eSIMFly — Product Prototype</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="styles/tokens.css" rel="stylesheet" />
+  <!-- Icon webfont: the serve proxy strips `content` from parsed stylesheets, so we
+       load the subset CSS as raw text and inject it as a <style> (raw bytes are
+       untouched). For the standalone bundle these resolve to inlined resources. -->
+  <meta name="ext-resource-dependency" content="styles/tabler-icons.css" data-resource-id="tablerCss" />
+  <meta name="ext-resource-dependency" content="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.31.0/dist/fonts/tabler-icons.woff2?v3.31.0" data-resource-id="tablerFont" />
+  <script>
+    (function () {
+      var R = window.__resources || {};
+      var cssUrl = R.tablerCss || "styles/tabler-icons.css";
+      fetch(cssUrl).then(function (r) { return r.text(); }).then(function (css) {
+        if (R.tablerFont) css = css.replace(/src:url\([^)]*\)[^;}]*/, 'src:url("' + R.tablerFont + '") format("woff2")');
+        var s = document.createElement("style");
+        s.id = "tabler-icons-inline";
+        s.textContent = css;
+        document.head.appendChild(s);
+      }).catch(function () {});
+    })();
+  </script>
+  <style>
+    #root { height: 100vh; }
+    .es-imgph, image-slot { box-shadow: none; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <template id="__bundler_thumbnail" data-bg-color="#2563EB">
+    <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+      <rect width="1200" height="800" fill="#2563EB"/>
+      <g transform="translate(470 250)" fill="#ffffff">
+        <rect x="0"   y="150" width="60" height="110" rx="30"/>
+        <rect x="100" y="90"  width="60" height="170" rx="30"/>
+        <rect x="200" y="20"  width="60" height="240" rx="30"/>
+        <path d="M-10 290C40 330 220 330 270 290" stroke="#ffffff" stroke-width="26" stroke-linecap="round" fill="none"/>
+      </g>
+    </svg>
+  </template>
+
+  <!-- image-slot web component (user-fillable imagery) -->
+  <script src="image-slot.js"></script>
+
+  <!-- React + Babel (pinned) -->
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <!-- app modules (Babel) -->
+  <script type="text/babel" src="src/tweaks-panel.jsx"></script>
+  <script type="text/babel" src="src/shared.jsx"></script>
+  <script type="text/babel" src="src/data.jsx"></script>
+  <script type="text/babel" src="src/ios-frame.jsx"></script>
+  <script type="text/babel" src="src/b2c-mobile.jsx"></script>
+  <script type="text/babel" src="src/b2c-desktop.jsx"></script>
+  <script type="text/babel" src="src/b2b-portal.jsx"></script>
+  <script type="text/babel" src="src/design-system.jsx"></script>
+  <script type="text/babel" src="src/app.jsx"></script>
+</body>
+</html>
